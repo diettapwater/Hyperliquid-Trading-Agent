@@ -1,0 +1,11 @@
+# Required
+openai>=1.0.0
+
+# Live mode (optional for paper-only use)
+hyperliquid-python-sdk>=0.9.0
+eth-account>=0.10.0
+
+# Kronos ML forecasting (optional)
+# Also requires cloning https://github.com/shiyu-coder/Kronos into kronos_proto/repo/
+# pandas>=2.0.0
+# torch   # install manually to match your CUDA setup

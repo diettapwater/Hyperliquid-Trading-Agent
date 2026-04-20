@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets
+.env
+env/
+*.key
+
+# Paper portfolio state
+hyperliquid_portfolio.json
+
+# Kronos model repo / weights
+kronos_proto/
+*.pt
+*.ckpt
+*.safetensors
+
+# Venv / build
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
